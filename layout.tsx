@@ -6,7 +6,6 @@ export const metadata: Metadata = {
   description: "Connect, share and discover.",
   manifest: "/manifest.webmanifest"
 };
-
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="en"><body>{children}</body></html>;
 }
